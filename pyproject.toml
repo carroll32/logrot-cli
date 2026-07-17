@@ -1,0 +1,13 @@
+[project]
+name = 'logrot-cli'
+version = '0.1.0'
+description = 'Size-based nginx log rotation with gzip archives.'
+requires-python = '>=3.10'
+authors = [{ name = 'carroll32' }]
+license = { text = 'MIT' }
+
+[project.scripts]
+logrot = 'src.logrot:main'
+
+[tool.setuptools]
+packages = ['src']
